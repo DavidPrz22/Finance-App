@@ -1,0 +1,46 @@
+{% extends "layout.html"%}
+
+{% block title %}
+    History
+{% endblock %}
+
+{% block main %}
+    <div class="buttons">
+        <button class="purchase">Purchases</button>
+        <button class="sale">Sales</button>
+        <button class="all">All</button>
+    </div>
+
+    <h2 class=quote-header>Purchase History</h2>
+    <table  style="display: {{ display }}">
+        <thead>
+            <tr>
+                <th>Symbol</th>
+                <th><span class="sort-element sort-amount">Price<i class="sorting sort-icon fa-solid fa-arrow-down"></i></span></th>
+                <th>Company</th>
+                <th>Type</th>
+                <th>Amount</th>
+                <th><span class="sort-element sort-total">Total<i class="sorting sort-icon-total fa-solid fa-arrow-down"></i></span></th>
+                <th>Date of Purchase</th>
+            </tr>
+        </thead>
+
+        <tbody class="table-records">
+                {% for stock in stocks %}
+                <tr>
+                    <td>{{ stock['symbol'] }}</td>
+                    <td>{{ stock['price'] }}$</td>
+                    <td>{{ stock['company'] }}</td>
+                    <td>{{ stock['type'] }}</td>
+                    <td>{{ stock['amount'] }}</td>
+                    <td>{{ stock['total'] }}$</td>
+                    <td>{{ stock['date'] }}</td>
+                </tr>
+                {% endfor %}
+        </tbody>
+    </table>
+
+    <div>{{ message }}</div>
+    <div class="pagination">
+    </div>
+{% endblock %}

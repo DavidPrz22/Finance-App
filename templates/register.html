@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+
+{% block main %}
+
+<form action="/register" method="post">
+    <div class="input-container">
+        <label for="username">User Name</label>
+        <input type="text" name="username" required autofocus id="username">
+    </div>
+    <div class="input-container">
+        <label for="password">Password</label>
+        <input type="password" name="password" required id="password">
+    </div>
+    <div class="input-container">
+        <label for="repeat-password">Repeat Password</label>
+        <input type="password" name="repeat-password" required  id="repeat-password">
+    </div>
+
+    <button type="submit" class="submit-btn">Submit</button>
+</form>
+
+{% endblock %}

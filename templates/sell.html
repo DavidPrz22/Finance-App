@@ -1,0 +1,75 @@
+{% extends "layout.html"%}
+
+{% block title %}
+    Sell
+{% endblock %}
+
+{% block main %}
+
+<h2 class=quote-header>Sell A Stock</h2>
+
+<form class="quote-form select-form" action="/sell" method="post">
+
+    <div class="input-container select">
+        <label for="symbol">Look up owned Stocks</label>
+        <select name="symbol" class="select-sell" autofocus autocomplete="off" required id="symbol">
+            <option value="" disabled selected>Select a symbol</option>
+
+            {% if symbols %}
+                {% for i in symbols %}
+                    <option value="{{ i['symbol'] }}">{{ i['symbol'] }}</option>
+                {% endfor %}
+            {% endif %}
+        </select>
+    </div>
+    <button type="submit">Search</button>
+</form>
+
+<div class="content">
+    <h2 class="quote-lookup">{{ message }}</h2>
+
+    <table class="{{ display }}">
+        <thead>
+            <tr>
+                <th>Symbol</th>
+                <th>Price</th>
+                <th>Company</th>
+                <th>Amount</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+
+        <tbody>
+    {% if stock %}
+            <tr>
+                <td>{{ stock['symbol'] }}</td>
+                <td>{{ stock['price'] }}$</td>
+                <td>{{ stock['company'] }}</td>
+                <td>{{ stock['amount'] }}</td>
+                <td>{{ stock['total'] }}$</td>
+            </tr>
+
+        </tbody>
+    </table>
+</div>
+
+<div class="selling-info">
+
+    <div class="stock-current-price">
+        Current '{{ stock['symbol'] }}' stock price: <span>{{ stock_price }}$</span>
+    </div>
+
+    <form class="purchase-form sell-form" action="/sell" method="post">
+        <input type="hidden" name="sell" value="{{ stock['symbol'] }}">
+
+        <div class='stock-amount-container'>
+            <label for="stock-amount">amount</label>
+            <input type="number" id="stock-amount" required name="amount" min="1" max="{{stock['amount']}}">
+        </div>
+
+        <button class="buy-btn" type="submit">Sell stock</button>
+    </form>
+</div>
+    {% endif %}
+{% endblock %}
+

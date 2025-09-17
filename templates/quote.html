@@ -1,0 +1,46 @@
+{% extends "layout.html"%}
+
+{% block title %}
+    Quote
+{% endblock %}
+
+{% block main %}
+
+<h2 class=quote-header>Lock up a stock's current price</h2>
+
+<form class="quote-form" action="/quote" method="post">
+
+    <div class="input-container">
+        <label for="symbol">Look up quote</label>
+        <input type="text" name="symbol" autofocus required id="symbol">
+    </div>
+    <button type="submit">Search</button>
+</form>
+
+<div class="content">
+    <h2 class="quote-lookup">{{ message }}</h2>
+
+    <table class="{{ display }}">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Symbol</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% if results %}
+                {% for quote in results %}
+                <tr>
+                    {% for i in quote %}
+                    <td>{{ quote[i] }}</td>
+                    {% endfor %}
+                </tr>
+                {% endfor %}
+            {% endif %}
+        </tbody>
+    </table>
+</div>
+
+{% endblock %}

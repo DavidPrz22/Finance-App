@@ -1,0 +1,52 @@
+{% extends "layout.html"%}
+
+{% block title %}
+    Buy
+{% endblock %}
+
+{% block main %}
+
+<h2 class=quote-header>Buy A Stock</h2>
+
+<form class="quote-form" action="/buy" method="post">
+
+    <div class="input-container">
+        <label for="symbol">Buy A Stock</label>
+        <input type="text" name="symbol" autofocus required id="symbol">
+    </div>
+    <button type="submit">Search</button>
+</form>
+
+<div class="content">
+    <h2 class="quote-lookup">{{ message }}</h2>
+
+    <table class="{{ display }}">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Symbol</th>
+                <th>Buy</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% if result %}
+                <tr>
+                    {% for quote in result %}
+                    <td>{{ result[quote] }}</td>
+                    {% endfor %}
+                    <td>
+                        <form class="purchase-form" action="/buy" method="post">
+                            <input type="hidden" name="buy" value="{{ result['symbol'] }}">
+                            <input type="number" id="stock-amount" required name="amount" min="1">
+                            <button class="buy-btn" type="submit">buy stock</button>
+                        </form>
+                    </td>
+                </tr>
+            {% endif %}
+        </tbody>
+    </table>
+</div>
+
+{% endblock %}

@@ -1,0 +1,706 @@
+/* Size for brand */
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+nav .navbar-brand
+{
+    font-size: xx-large;
+}
+
+/* Colors for brand */
+nav .navbar-brand .blue
+{
+    color: #537fbe;
+}
+
+nav .navbar-brand .red
+{
+    color: #ea433b;
+}
+
+nav .navbar-brand .yellow
+{
+    color: #f5b82e;
+}
+
+nav .navbar-brand .green
+{
+    color: #2e944b;
+}
+
+main.container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+main.container form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    gap: 1rem;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+    background-color: white;
+}
+
+main.container form .input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+}
+
+main.container form .input-container label {
+    align-self: flex-start;
+}
+
+main.container form .input-container input {
+    padding: 0.5rem;
+}
+
+main.container form .submit-btn {
+    background-color: #E52B50;
+    padding: 0.5rem 1.5rem;
+    border: none;
+    font-weight: 700;
+    border-radius: 10px;
+    color: white;
+}
+
+.quote-lookup, .quote-header {
+    color: #D2122E;
+    font-family: "Raleway", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+main.quote-container .quote-form button {
+    border: none;
+    color: white;
+    background-color: #D2122E;
+    padding: 0.5rem 1rem;
+    font-family: "Roboto", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+main.quote-container table {
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Raleway", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-top: 2rem;
+}
+
+main.quote-container table th {
+    background-color: black;
+    color: white;
+}
+
+main.quote-container table td,
+main.quote-container table th {
+    width: 33.33%;
+    padding: 1rem 2rem;
+}
+
+main.quote-container table tr:nth-of-type(2n) {
+    background-color: 	#D3D3D3;
+}
+
+main.quote-container table {
+    display: none;
+}
+
+main.quote-container table.display {
+    display: table;
+}
+
+.nav-user {
+    display: flex;
+    align-items: center;
+}
+
+.nav-user .nav-item.user-data {
+    padding: 0.5rem;
+    font-family: "Raleway", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.buy-btn {
+    background-color: #FEBE10;
+    padding: 0.5rem 1.5rem;
+    border: none;
+    font-weight: 700;
+    border-radius: 10px;
+    color: white;
+}
+
+form.purchase-form {
+    flex-direction: row !important;
+}
+
+form.purchase-form #stock-amount{
+    width: 70px;
+    padding: 0.5rem;
+}
+
+.selling-info {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    font-family: "Raleway", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.selling-info span {
+    margin-left: 10px;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.selling-info .stock-current-price {
+    margin-top: 1.7rem;
+}
+
+.stock-amount-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+
+form.sell-form {
+    padding: 1rem !important;
+    align-items: flex-end !important;
+}
+
+
+.select-sell {
+    padding: 1rem;
+    width: 50%;
+    font-family: "Raleway", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.select {
+    align-items: center;
+}
+
+.select label {
+    align-self: center !important;
+}
+
+.select-form {
+    padding: 0 1rem !important;
+}
+
+
+.meta-data {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+    font-family: "Roboto", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.meta-data div span {
+    font-weight: bold;
+    font-size: 1.5rem
+}
+
+
+.index-table .price__table,
+.index-table .symbol__table {
+    font-weight: bold;
+}
+
+.index-table .company__table {
+    font-size: 1rem;
+}
+
+.index-table {
+    box-shadow: 0px 13px 13px 2px rgba(0,0,0,0.27);
+}
+
+.index-table thead th {
+    background-color: #E0E0E0 !important;
+    color: black !important;
+}
+
+.index-table tbody tr {
+    border-bottom: 1px solid #C0C0C0;
+}
+
+.index-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.index-table tr {
+    background-color: white !important;
+}
+
+a {
+    text-decoration: none;
+}
+
+.user-data-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.user-data-container .user-cash h2 {
+    display: flex;
+    flex-direction: column;
+    font-family: "Roboto", sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.user-data-container .user-cash h2 span {
+    font-size: 2rem;
+}
+
+.user-data-container .user-cash h2 span span {
+    font-size: 1rem;
+}
+
+.user-data-container .options-container {
+    display: grid;
+    grid-template-columns: 300px 300px;
+    gap: 1rem;
+}
+
+.user-data-container .options-container .option {
+    box-shadow: 0px 13px 13px 2px rgba(0,0,0,0.27);
+    border-radius: 10px;
+    background-color: white;
+}
+
+.user-data-container .options-container .option a {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: black;
+    padding: 2rem 2.5rem;
+    align-items: center;
+}
+
+.user-data-container .options-container .option a i {
+    font-size: 2rem;
+}
+
+.user-data-container .options-container .option:hover a{
+    color: grey;
+}
+
+.note-container {
+    display: flex;
+    justify-content: center;
+    box-shadow: 0px 13px 13px 2px rgba(0,0,0,0.27);
+    padding: 1rem 0;
+    background-color: white;
+    border-radius: 10px;
+    width: 50%;
+    align-self: center;
+}
+
+.note-container .coin {
+    width: 300px;
+    height: 200px;
+}
+
+.note-container .coin img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.note-container .text-content {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 1rem;
+
+}
+
+.note-container .text-content .text-header {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.note-container .text-content .text-header span {
+    font-size: 1rem;
+    margin-top: 10px;
+    color: rgb(105,105,105);
+    font-weight: 400;
+}
+
+.note-container .text-content button {
+    padding: 0.5rem 2rem;
+    font-family: "Roboto", sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 3em;
+    background-color: #007FFF;
+    color: white;
+    border: none;
+}
+
+.bg-color {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    background-image: linear-gradient(to right top, #3a69b4, #008dd0, #00aecf, #00cbb1, #5fe186, #98de5f, #cbd63d, #fbca2c, #ffaa0a, #ff8700, #ff6013, #ff2626);
+    padding: 2rem;
+}
+
+.add-cash-modal {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background-color: rgba(128,128,128, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;
+    position: relative;
+    transition: transform 250ms ease-in-out;
+    transform: scale(0);
+}
+
+.add-cash-modal .img-top {
+    display: flex;
+    padding: 3rem;
+    width: 100%;
+    background-color: #002D62;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.add-cash-modal .form-container {
+    padding: 2rem;
+    background-color: white;
+    width: 100%;
+}
+
+.add-cash-modal .form-container .header {
+    padding: 1rem 0;
+    border-bottom: 1px solid #e5e7f2;
+    font-family: "Raleway", sans-serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.payment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding-top: 1rem;
+}
+
+.payment-form .label-container,
+.payment-form .label-container .content{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.payment-form .usd span {
+    position: absolute;
+    bottom: 23%;
+    left: 1%;
+}
+
+.payment-form .usd input{
+    padding-left: 50px;
+}
+
+.payment-form .side {
+    flex-direction: row;
+    gap: 2rem;
+}
+
+.payment-form .side .content {
+    width: 50%;
+}
+
+.payment-form .exp input#expiration{
+    width: 50%;
+}
+
+.label-container label {
+    position: absolute;
+    bottom: -65%;
+}
+
+.label-container input {
+    padding: 0.5rem;
+    background-color: white;
+    border-radius: 5px;
+    border: 2px solid rgb(128,128,128);
+}
+
+.label-container button {
+    border: none;
+    background-color: #002D62;
+    padding: 1rem;
+    color: white;
+    font-family: "Raleway", sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.payment-form .button {
+    padding-top: 1rem;
+    border-top: 2px solid #e5e7f2;
+}
+
+
+.credit-card-front {
+    padding: 2rem;
+    padding-right: 2.6rem;
+    background-image: linear-gradient(to right top, #d16ba5, #c777b9, #ba83ca, #aa8fd8, #9a9ae1, #8aa7ec, #79b3f4, #69bff8, #52cffe, #41dfff, #46eefa, #5ffbf1);;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    border-radius: 10px;
+    width: 450px;
+    position: relative;
+    top: 5rem;
+    left: 15%;
+    z-index: 2;
+}
+
+.credit-card-front .circles {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.credit-card-front .circles .circle-filled {
+    background-color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.credit-card-front .circles .circle-border {
+    background-color: transparent;
+    width: 25px;
+    height: 25px;
+    border: 1px solid white;
+    border-radius: 50%;
+}
+
+.credit-card-front .lower-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    color: white;
+}
+
+.credit-card-front .lower-section .serial {
+    font-size: 1.88rem;
+}
+
+.credit-card-front .lower-section .name-section {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.credit-card-back {
+    width: 450px;
+    background-color: #DCDCDC;
+    border-radius: 10px;
+    position: relative;
+}
+
+.credit-card-back .black-strand {
+    display: block;
+    height: 50px;
+    background-color: black;
+    margin: 2rem 0 1.5rem 0;
+}
+
+.credit-card-back .serial {
+    padding: 0.5rem 0.5rem;
+    padding-right: 20px;
+    border-radius: 10px;
+    margin: 0 auto;
+    width: 80%;
+    background-color: grey;
+    color: white;
+    text-align: right;
+}
+
+.close {
+    position: absolute;
+    right: 1.5rem;
+    top: 1rem;
+    font-size: 1.5rem;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+
+.add-cash-modal.scaleup .modal-wrapper {
+    transform: scale(1);
+}
+
+.validate_message {
+    font-size: 1.2rem;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+}
+
+.correct {
+    color: #1B4D3E;
+}
+
+.wrong {
+    color: #E32636;
+}
+
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    font-size: 1.5rem;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 1rem;
+}
+
+.buttons button {
+    padding: 1rem;
+    border: none;
+    border-radius: 3em;
+    background-color: #FEBE10;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.sort-element {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background-color: black;
+    cursor: pointer;
+}
+
+
+.sorting {
+    transition: transform 150ms ease-in-out;
+    transform: rotate(0deg);
+}
+
+.sort-amount .sort-icon.rotate{
+    transform: rotate(180deg);
+}
+
+.sort-total .sort-icon-total.rotate{
+    transform: rotate(180deg);
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.page-scroll-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    border-radius: 10px;
+    border: 1px solid #C0C0C0;
+    padding: 0.8rem 2rem;
+}
+
+.page-scroll-container .index-list {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.page-scroll-container button {
+    border: none;
+    background-color: white;
+    font-size: 1.2rem;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    color: black;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+
+}
+
+.page-scroll-container .index-list .index button {
+    display: flex;
+    justify-content: center;
+    border: none;
+    font-size: 1.2rem;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    width: 30px;
+    height: 30px;
+    color: black;
+    border-radius: 50%;
+}
+
+.page-scroll-container .index-list .index.selected button{
+    background-color: #D2122E;
+    color: white;
+}
+
+
+.page-scroll-container .index-list .index button:hover {
+    background-color: #002D62;
+    color: white;
+}

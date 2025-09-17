@@ -1,0 +1,70 @@
+
+        <div class='add-cash-modal'>
+            <div class="modal-wrapper" id="modal-wrapper">
+                <span class="close">X</span>
+                <div class="img-top">
+                    <div class="credit-card-front">
+                        <div class="circles">
+                            <span class="circle-filled"></span>
+                            <span class="circle-border"></span>
+                        </div>
+                        <div class="lower-section">
+                            <h2 class="serial">0000 0000 0000 0000</h2>
+                            <div class="name-section">
+                                Card Holder
+                                <span>00/00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="credit-card-back">
+                        <span class="black-strand"></span>
+                        <h2 class="serial">0000</h2>
+                    </div>
+                </div>
+                <div class='form-container'>
+                    <h2 class='header'>Payment details form</h2>
+                    <form action='/cash' class='payment-form' method="post">
+                        <div class="label-container usd">
+                            <label for="amount">Amount to add to wallet</label>
+                            <span>USD</span>
+                            <input type="number" id="amount" name="amount">
+                        </div>
+                        <div class="label-container side">
+                            <div class='content name-container'>
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name">
+                            </div>
+                            <div class='content last-name-container'>
+                                <label for="last_name">Last Name</label>
+                                <input type="text" id="last_name" name="last_name">
+                            </div>
+                        </div>
+                        <div class="label-container side">
+                            <div class='content card-number-container'>
+                                <label type="number" for="card-number">Credit Card Number</label>
+                                <input id="card-number" placeholder="***** ***** *****" name="card-number">
+                            </div>
+                            <div class='content security-container'>
+                                <label for="security">Security Code</label>
+                                <input type="number" placeholder="CVV" id="security" name="security">
+                            </div>
+                        </div>
+                        <div class="label-container exp">
+                            <label for="expiration">Card Expiration</label>
+                            <input type="number" placeholder="MM/YY" id="expiration" name="expiration">
+                        </div>
+                        <div class="label-container button">
+                            <span class="validate_message"></span>
+                            <button class="submit-form-button" type="submit">SUBMIT</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="page-scroll-container">
+            <button class="button_previous-page"><i class="fa-solid fa-arrow-left"></i> previous</button>
+            <ul class="index-list">
+            </ul>
+            <button class="button_next-page">next <i class="fa-solid fa-arrow-right"></i></button>
+        </div>

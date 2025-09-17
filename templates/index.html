@@ -1,0 +1,114 @@
+{% extends "layout.html"%}
+
+{% block title %}
+    Index
+{% endblock %}
+
+{% block feed %}
+<div class="bg-color">
+    <div class="user-data-container">
+        <div class="user-cash">
+            <h2>
+                BALANCE
+                <span class="update-cash">
+                    ${{ user[0]["cash"]| round(2) }}
+                    <span>USD</span>
+                </span>
+            </h2>
+        </div>
+
+        <div class="options-container">
+            <div class="option">
+                <a href="/buy">
+                    <i class="fa-solid fa-circle-plus"></i>
+                    Buy Stocks
+                </a>
+            </div>
+            <div class="option">
+                <a href="/sell">
+                    <i class="fa-solid fa-money-bill"></i>
+                    Sell Stocks
+                </a>
+            </div>
+            <div class="option">
+                <a href="/quote">
+                    <i class="fa-solid fa-arrow-up-long"></i>
+                    Search Stock
+                </a>
+            </div>
+            <div class="option">
+                <a href="/history">
+                    <i class="fa-regular fa-clipboard"></i>
+                    History
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="note-container">
+        <div class="coin">
+            <img src="/static/coin.png">
+        </div>
+        <div class="text-content">
+            <h2 class="text-header">
+                Welcome to CS50 finance!
+                <span>
+                    Search, Buy and Sell stocks here on finance. Feel free to add cash to your wallet!
+                </span>
+            </h2>
+            <button class="add-funds">Add Cash</button>
+        </div>
+    </div>
+</div>
+<div class='modal-container'>
+
+</div>
+{% endblock %}
+
+{% block main %}
+    {% if index_table %}
+    <h2 class='quote-header'> Your current Holdings </h2>
+    <table class='display index-table'>
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Symbol</th>
+                <th>Company</th>
+                <th>Shares</th>
+                <th>Price</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+
+        <tbody>
+                {% for index in index_table %}
+                <tr>
+                    <td class="id__table">{{ index['id'] }}</td>
+                    <td class="symbol__table">{{ index['symbol'] }}</td>
+                    <td class="company__table">{{ index['company'] }}</td>
+                    <td class="shares__table">{{ index['amount'] }}</td>
+                    <td class="price__table">{{ index['price'] | round(2) }}$</td>
+                    <td class="total__table">{{ index['amount'] * index['price'] | round(2) }}$</td>
+                </tr>
+                {% endfor %}
+        </tbody>
+    </table>
+
+    <div class='meta-data'>
+        <div>
+            Major Holding: <span>{{ symbol_with_most_shares }}</span>
+        </div>
+        <div>
+           Number of shares: <span>{{ max_shares }}</span>
+        </div>
+
+        <div>
+            Total amount for holding: <span>{{ total_max_shares| round(2) }}$</span>
+        </div>
+
+        <div>
+            TOTAL VALUE OF ALL SHARES: <span>{{ total| round(2) }}$</span>
+        </div>
+    </div>
+    {% endif %}
+{% endblock %}
